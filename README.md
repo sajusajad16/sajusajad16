@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sajad
+# 👋 Hi, I'm Muhammed Sajad
 
 🎓 Cybersecurity Student
 🔐 Aspiring SOC Analyst & Penetration Tester
@@ -36,6 +36,15 @@
 
 ---
 
+## 🚀 Projects
+
+* 🌐 Web Penetration Testing Reports
+* 🔍 Nmap Network Scanning
+* 🧠 TryHackMe Writeups
+* 🐍 Python Port Scanner
+
+---
+
 ## 📈 Goals
 
 * Become a SOC Analyst
@@ -46,4 +55,8 @@
 
 ## 📫 Connect with Me
 
-* GitHub: https://github.com/sajusajad16
+* 💼 [LinkedIn](https://www.linkedin.com/in/muhammed-sajad-a8854b375/)
+* 📧 [Email Me](mailto:sajusajadpa123@gmail.com)
+* 🐙 [GitHub](https://github.com/sajusajad16)
+
+##

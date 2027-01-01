@@ -2,6 +2,8 @@
 
 Static responsive portfolio website, published from the `portfolio/` directory with GitHub Pages.
 
+Deployment configuration refreshed on 1 January 2027.
+
 ## Publish
 The repository includes a GitHub Actions workflow at `.github/workflows/deploy-portfolio.yml`. Set GitHub Pages build and deployment source to **GitHub Actions** in repository Settings → Pages.
 
